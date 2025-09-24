@@ -3,7 +3,7 @@ class TaskA implements Runnable{
     public static int count=0;
     @Override
     public void run(){
-        for (int i = 0; i < 1000000; i++){
+        for (int i = 0; i < 10000; i++){
             count++;
         }
     }

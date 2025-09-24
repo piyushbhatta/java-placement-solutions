@@ -1,0 +1,53 @@
+1.) Producer Consumer Problem
+The Problem
+
+Producer: Generates data (items) and places them into a shared buffer.
+Consumer: Takes data (items) out of the shared buffer and processes them.
+Buffer: A fixed-size queue shared between producer(s) and consumer(s).
+
+Constraints:
+The producer must wait if the buffer is full (to avoid overwriting unconsumed data).
+The consumer must wait if the buffer is empty (to avoid consuming non-existent data).
+Access to the shared buffer must be mutually exclusive (no race conditions).
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Pseudo Code
+Producer
+do
+    item = produce_item()         // create an item
+
+    wait(empty)                   // wait if no empty slot
+    wait(mutex)                   // lock buffer
+
+    insert_item(item)             // put item into buffer
+
+    signal(mutex)                 // unlock buffer
+    signal(full)                  // one more filled slot available
+
+while(true)
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+Consumer
+do
+    wait(full)                    // wait if buffer empty
+    wait(mutex)                   // lock buffer
+
+    item = remove_item()          // take item from buffer
+
+    signal(mutex)                 // unlock buffer
+    signal(empty)                 // one more empty slot available
+
+    consume_item(item)            // process item
+
+while(true)
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+2.) Reader Writer Problem
+1. What is the Reader–Writer Problem?
+We have a shared resource (e.g., a database, a file).
+Readers only read the data → multiple readers can read at the same time (no problem).
+Writers write/update the data → only one writer should write, and no reader should be reading at the same time.
+
+Goal:
+Allow concurrent reads (many readers together).
+Allow exclusive write (only one writer, no readers at the same time).

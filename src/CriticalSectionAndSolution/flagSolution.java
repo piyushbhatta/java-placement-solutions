@@ -22,7 +22,7 @@ public class flagSolution {
         Thread t2 = new Thread(new Task(), "T2");
 
         t1.start();
-        Thread.sleep(200);
+        Thread.sleep(10);
         t2.start();
 
     }
