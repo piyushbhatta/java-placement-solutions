@@ -1,18 +1,25 @@
-## 💼 Java Placement Problems Repository
+# Java Placement Problems
 
-This repository contains a curated collection of **Java coding problems** commonly asked in technical interviews and placement exams. The problems cover key topics such as **arrays, strings, recursion, sorting, searching, linked lists and more.
+This repository contains Java coding problems that are commonly asked in **placement exams** and **technical interviews**.
 
----
+## Topics
 
-## 📌 What's Inside?
+* Arrays
+* Strings
+* Searching
+* Sorting
+* Recursion
+* Linked Lists
+* Stacks
+* Queues
+* Trees
+* Dynamic Programming
+* And more...
 
-- ✅ 250+ Java problems from popular placement guides (e.g., Striver's DSA Sheet)
-- 📁 Organized topic-wise for easy navigation
-- 🧠 Clean and readable Java solutions with comments
-- 📝 Notes and logic explained for tricky problems
+## Purpose
 
----
+* Practice Java programming
+* Improve problem-solving skills
+* Prepare for placements and coding interviews
 
-## 🗂️ Folder Structure
-
-
+If you find this repository useful, consider giving it a star.
